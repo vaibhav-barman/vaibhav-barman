@@ -5,7 +5,7 @@
 </a>
 
 <p>
-  <a href="https://vaibhav-barman.github.io/vaibhav-barman/"><img src="https://img.shields.io/badge/ENTER-3D_PROFILE-ffffff?style=for-the-badge&labelColor=000000&color=111111&logo=threedotjs&logoColor=white" alt="ENTER"/></a>
+  <a href="https://vaibhav-barman.github.io"><img src="https://img.shields.io/badge/ENTER-3D_PROFILE-ffffff?style=for-the-badge&labelColor=000000&color=111111&logo=threedotjs&logoColor=white" alt="ENTER"/></a>
   <a href="https://vaibhav-barman.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-vaibhav--barman.github.io-ffffff?style=for-the-badge&labelColor=000000&color=111111" alt="PORTFOLIO"/></a>
   <a href="https://www.linkedin.com/in/vaibhavbarman/"><img src="https://img.shields.io/badge/LINKEDIN-vaibhavbarman-ffffff?style=for-the-badge&labelColor=000000&color=111111" alt="LINKEDIN"/></a>
   <a href="https://vaibhav-barman.github.io/resume.html"><img src="https://img.shields.io/badge/STATUS-open_to_remote_roles-ffffff?style=for-the-badge&labelColor=000000&color=111111" alt="STATUS"/></a>
