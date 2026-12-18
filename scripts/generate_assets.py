@@ -578,6 +578,74 @@ def panel(fname, label, scene, info, overlay=""):
     write(fname, svg)
 
 
+# ------------------------------------------------------ featured: triagent
+def fx_triagent():
+    T = 18.0
+    s = Scene(1200, 500, gx=380, hy=72, f=400, D=4.0, camH=3.8, T=T, h=.75)
+    s.node_s("inc", 66, 352, "incident", "", kind="ring")
+    s.node_s("guard", 150, 268, "input guard", "injection check")
+    s.node_s("sup", 250, 350, "supervisor", "plans next step")
+    s.node_s("res", 350, 232, "research", "runbook rag · mcp")
+    s.node_s("diag", 372, 412, "diagnostics", "git · code · tickets")
+    s.node_s("chk", 470, 300, "guardrail", "max steps · loops")
+    s.node_s("hitl", 560, 208, "SIGN-OFF", "postgres pause")
+    s.node_s("rep", 610, 374, "reporter", "root cause")
+    s.node_s("end", 700, 300, "report.md", "", kind="ring")
+    s.edge("inc", "guard"); s.edge("guard", "sup")
+    s.edge("sup", "res"); s.edge("sup", "diag"); s.edge("sup", "hitl", dashed=True); s.edge("sup", "rep", dashed=True)
+    s.edge("res", "chk"); s.edge("diag", "chk"); s.edge("hitl", "chk")
+    s.edge("chk", "sup", bend=30, dashed=True); s.edge("chk", "rep"); s.edge("rep", "end")
+    st = .5
+    s.run(["inc", "guard", "sup", "res", "chk", "sup", "diag", "chk", "sup", "rep", "end"], 0.3, st)
+    t = s.run(["inc", "guard", "sup", "diag", "chk", "sup", "hitl"], 7.2, st)
+    s.run(["hitl", "chk", "sup", "rep", "end"], t + 2.4, st)
+    ov = (f'<text x="48" y="58" font-family="{MONO}" font-size="12" letter-spacing="3" fill="{DIM}">PATH</text>'
+          + s.window_text(100, 58, [(0, 7, "A · read-only: research, diagnose, write the report"),
+                                     (7, 18, "B · proposes a fix → graph pauses until a human signs off")], 12, fill=TEXT, ls="1")
+          + f'<text x="48" y="472" font-family="{MONO}" font-size="11.5" letter-spacing="1" fill="{DIM}">mutating tools are never bound to an llm · 0 unapproved mutations in evals</text>')
+    info = info_column(784, "P / 01", "INCIDENT TRIAGE", ["Triagent"],
+                       "Investigates incidents across runbooks, post-mortems, stacktraces and git history, and cannot touch a ticket or open a PR until a human signs off.",
+                       [("graph", "LangGraph supervisor + HITL"), ("llm", "Groq gpt-oss-120b → Gemini"),
+                        ("tools", "3 FastMCP stdio servers"), ("store", "Postgres · Redis · Qdrant")],
+                       ["LangGraph", "MCP", "FastAPI", "Qdrant", "Postgres", "Redis"], "triagent")
+    panel("fx-triagent.svg", "Triagent: input guard, supervisor, research and diagnostics specialists, guardrail check, human sign-off before any change, root-cause report.", s, info, ov)
+
+
+# ---------------------------------------------------- featured: twelfthman
+def fx_twelfthman():
+    T = 16.0
+    s = Scene(1200, 500, gx=380, hy=72, f=400, D=4.0, camH=3.8, T=T, h=.75)
+    s.node_s("msg", 66, 352, "message", "", kind="ring")
+    s.node_s("auth", 150, 280, "auth", "jwt · limits")
+    s.node_s("router", 240, 352, "ROUTER", "q&a or action")
+    s.node_s("cache", 330, 234, "cache", "semantic")
+    s.node_s("rag", 450, 216, "hybrid RAG", "bm25 + dense · rrf")
+    s.node_s("ans", 590, 250, "answer", "cited sources", kind="ring")
+    s.node_s("prop", 350, 414, "proposal", "compliance gates")
+    s.node_s("appr", 480, 372, "APPROVE", "hmac token")
+    s.node_s("op", 604, 414, "operator", "re-checks · writes")
+    s.node_s("done", 700, 322, "done", "", kind="ring")
+    s.edge("msg", "auth"); s.edge("auth", "router")
+    s.edge("router", "cache"); s.edge("cache", "rag"); s.edge("rag", "ans"); s.edge("cache", "ans", bend=72, dashed=True); s.edge("ans", "done")
+    s.edge("router", "prop"); s.edge("prop", "appr"); s.edge("appr", "op"); s.edge("op", "done")
+    st = .5
+    s.run(["msg", "auth", "router", "cache", "rag", "ans", "done"], 0.3, st)
+    s.run(["msg", "auth", "router", "cache", "ans", "done"], 5.4, st)
+    t = s.run(["msg", "auth", "router", "prop", "appr"], 9.6, st)
+    s.run(["appr", "op", "done"], t + 2.0, st)
+    ov = (f'<text x="48" y="58" font-family="{MONO}" font-size="12" letter-spacing="3" fill="{DIM}">PATH</text>'
+          + s.window_text(100, 58, [(0, 5.2, "A · rules question → hybrid RAG → cited answer"),
+                                     (5.2, 9.4, "B · repeat question → semantic cache hit, no llm call"),
+                                     (9.4, 16, "C · swap staged → you approve → rules re-checked → write")], 12, fill=TEXT, ls="1")
+          + f'<text x="48" y="472" font-family="{MONO}" font-size="11.5" letter-spacing="1" fill="{DIM}">age + region rules live in code and fail closed · live on aws ec2</text>')
+    info = info_column(784, "P / 02", "AI CO-PILOT", ["TwelfthMan"],
+                       "A fantasy cricket co-pilot that answers rules questions with cited sources and stages bookings and swaps, but changes nothing until you approve.",
+                       [("graph", "LangGraph intent router"), ("llm", "Gemini → Groq → NVIDIA NIM"),
+                        ("rag", "Qdrant + BM25 · RRF"), ("ship", "AWS EC2 · LangSmith")],
+                       ["LangGraph", "FastAPI", "Qdrant", "Gemini", "LangSmith", "AWS"], "twelfthman")
+    panel("fx-twelfthman.svg", "TwelfthMan: auth, LangGraph intent router, semantic cache and hybrid RAG for cited answers, or a compliance-gated proposal that runs only after human approval.", s, info, ov)
+
+
 # ------------------------------------------------------- featured: blog
 def fx_blog():
     T = 14.0
@@ -610,7 +678,7 @@ def fx_blog():
           + s.window_text(92, 66, [(0, 7, "closed_book · timeless topic · research skipped"),
                                     (7, 14, "open_book · time-sensitive · tavily research first")], 12, fill=TEXT, ls="1")
           + f'<text x="48" y="472" font-family="{MONO}" font-size="11.5" letter-spacing="1" fill="{DIM}">Send() fans out one worker per section · unsupported links stripped</text>')
-    info = info_column(784, "P / 01", "MULTI-AGENT", ["Blog Writing Agent"],
+    info = info_column(784, "P / 03", "MULTI-AGENT", ["Blog Writing Agent"],
                        "Give it a topic. It decides whether the web is needed, plans the post, writes every section in parallel and saves Markdown with real sources only.",
                        [("graph", "LangGraph · Send fan-out"), ("model", "Gemini · structured output"),
                         ("budget", "20 req/day, every call metered"), ("guards", "no invented links, honest gaps")],
@@ -646,7 +714,7 @@ def fx_selfrag():
                                      (3.4, 9.8, "B · not fully supported → revise until grounded"),
                                      (9.8, 18, "C · not useful → rewrite query, retrieve again")], 12, fill=TEXT, ls="1")
           + f'<text x="48" y="472" font-family="{MONO}" font-size="11.5" letter-spacing="1" fill="{DIM}">pydantic judgements · bounded retries + revisions, so it always halts</text>')
-    info = info_column(784, "P / 02", "REFLECTIVE RAG", ["Self-RAG"],
+    info = info_column(784, "P / 04", "REFLECTIVE RAG", ["Self-RAG"],
                        "Decides whether to retrieve, grades each chunk, checks that its answer is grounded and useful, and rewrites the query when it is not.",
                        [("graph", "LangGraph · 11 nodes"), ("llm", "Groq gpt-oss-20b → 120b"),
                         ("embed", "Ollama mxbai-embed-large"), ("store", "Chroma, local")],
@@ -701,7 +769,7 @@ def fx_crag():
                   f'<rect x="{bx + 26}" y="{y}" width="{vals[0]}" height="9" rx="2" fill="url(#cht)">'
                   f'<animate attributeName="width" values="{";".join(vals)}" keyTimes="{kt(kts)}" dur="{n(T)}s" repeatCount="indefinite" calcMode="spline" keySplines="{";".join([".5 0 .2 1"] * (len(vals) - 1))}"/></rect>')
     ov.append(f'<text x="48" y="472" font-family="{MONO}" font-size="11.5" letter-spacing="1" fill="{DIM}">answers only from refined context · cites file.pdf p.N or url</text>')
-    info = info_column(784, "P / 03", "CORRECTIVE RAG", ["Corrective RAG"],
+    info = info_column(784, "P / 05", "CORRECTIVE RAG", ["Corrective RAG"],
                        "Grades what the retriever returns before trusting it. Good chunks are refined into strips, weak ones trigger a rewritten web search.",
                        [("graph", "LangGraph · conditional edges"), ("llm", "Gemini flash-lite → flash"),
                         ("embed", "Ollama nomic-embed-text"), ("store", "Pinecone serverless")],
@@ -943,13 +1011,15 @@ def whoami_card():
 if __name__ == "__main__":
     hero()
     whoami_card()
+    fx_triagent()
+    fx_twelfthman()
     fx_blog()
     fx_selfrag()
     fx_crag()
     agent_loop()
     icons()
     header("h-whoami.svg", "01", "WHOAMI", "identity.load()")
-    header("h-flagship.svg", "02", "FLAGSHIP BUILDS", "three agentic pipelines")
+    header("h-flagship.svg", "02", "FLAGSHIP BUILDS", "five agentic pipelines")
     header("h-loop.svg", "03", "HOW I BUILD", "agent_loop.run()")
     header("h-builds.svg", "04", "MORE BUILDS", "ls ./agents ./rag ./mcp")
     header("h-lab.svg", "05", "LAB NOTEBOOK", "ls ./experiments")
