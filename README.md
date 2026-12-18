@@ -23,6 +23,10 @@ One rule runs through all of it: **a model shouldn't grade its own homework.** M
 
 <img src="./assets/v2/h-flagship.svg" width="100%" alt="02 flagship builds"/>
 
+<a href="https://github.com/vaibhav-barman/triagent"><img src="./assets/v2/fx-triagent.svg" width="100%" alt="Triagent. An incident-triage agent: an input guard screens for prompt injection, a LangGraph supervisor sends read-only research and diagnostics specialists through three MCP servers, a guardrail check caps steps, and any ticket update or fix PR pauses in a Postgres checkpoint until a human signs off. Groq with Gemini fallback, Qdrant hybrid search, FastAPI, Redis."/></a>
+
+<a href="https://github.com/vaibhav-barman/twelfthman"><img src="./assets/v2/fx-twelfthman.svg" width="100%" alt="TwelfthMan. A fantasy cricket co-pilot: a LangGraph intent router sends rules questions through a semantic cache and hybrid RAG to a cited answer, and bookings or swaps to a compliance-gated proposal that runs only after a human approves with a single-use token. Gemini, Groq and NVIDIA NIM fallback chain, live on AWS EC2."/></a>
+
 <a href="https://github.com/vaibhav-barman/blog-wriring-agent"><img src="./assets/v2/fx-blog.svg" width="100%" alt="Blog Writing Agent. A LangGraph pipeline: router decides if research is needed, optional Tavily research, an orchestrator plans 4 to 6 sections, parallel workers write them via Send, a reducer orders, cites and saves Markdown."/></a>
 
 <a href="https://github.com/vaibhav-barman/self-rag"><img src="./assets/v2/fx-selfrag.svg" width="100%" alt="Self-RAG. Decides whether to retrieve, grades chunk relevance, checks the answer is supported and useful, revises unsupported answers and rewrites the query when the answer is not useful. Groq, Ollama embeddings, Chroma."/></a>
@@ -35,7 +39,7 @@ One rule runs through all of it: **a model shouldn't grade its own homework.** M
 
 <img src="./assets/v2/agent-loop.svg" width="100%" alt="Agent loop: task, plan, act, observe, critic, ship. Rejected drafts go from critic back to plan."/>
 
-It's the same loop each time: **ISSUP / ISUSE reflection** in Self-RAG, the **retrieval evaluator** in Corrective RAG, the **critic loop** in GitCommit AI, the **execute-and-repair loop** in LocalForge-AI.
+It's the same loop each time: the **human sign-off gate** in Triagent and TwelfthMan, **ISSUP / ISUSE reflection** in Self-RAG, the **retrieval evaluator** in Corrective RAG, the **critic loop** in GitCommit AI, the **execute-and-repair loop** in LocalForge-AI.
 
 <img src="./assets/v2/h-builds.svg" width="100%" alt="04 more builds"/>
 
