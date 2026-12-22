@@ -1,32 +1,44 @@
-"""Recolours the generated contribution graphics to match the black / silver theme.
+"""Paints the generated contribution graphics in the profile's colours.
 
-github-profile-3d-contrib takes language colours straight from GitHub
-(Python blue, JavaScript yellow, ...) and has no setting for them, so this
-runs after it in the workflow and maps every coloured value to a grey ramp,
-in order of first appearance. Greys are left alone.
+The generator draws them in greys plus GitHub's own language colours. This runs
+after it in the workflow: language colours become greys, then every grey takes
+its place on the ramp below.
 
-    python scripts/mono_contrib.py profile-3d-contrib/profile-mono.svg ...
+    python scripts/mono_contrib.py profile-3d-contrib/*.svg
 """
 import re
 import sys
 
-RAMP = ["#f2f2f2", "#b8b8b8", "#8c8c8c", "#666666", "#4d4d4d", "#3a3a3a", "#2e2e2e"]
-OTHER = {"#444444": "#262626"}  # the action's fixed colour for "other" languages
+PALETTE = ["#ffc61a", "#f0b000", "#c98f00", "#7d5a05", "#3a2b08", "#15110a"]
+GREYS = ["#f2f2f2", "#b8b8b8", "#8c8c8c", "#666666", "#4d4d4d", "#3a3a3a", "#2e2e2e"]
+OTHER = {"#444444": "#262626"}
 HEX = re.compile(r"#([0-9a-fA-F]{6})\b")
+RGB = re.compile(r"rgb\((\d+), (\d+), (\d+)\)")
 
 
-def coloured(h):
-    r, g, b = (int(h[i:i + 2], 16) for i in (0, 2, 4))
-    return max(r, g, b) - min(r, g, b) > 12
+def split(h):
+    return [int(h[i:i + 2], 16) for i in (0, 2, 4)]
 
 
-def recolour(svg):
-    mapping = dict(OTHER)
+def to_grey(svg):
+    seen = dict(OTHER)
     for m in HEX.finditer(svg):
-        h = "#" + m.group(1).lower()
-        if h not in mapping and coloured(m.group(1)):
-            mapping[h] = RAMP[min(len([k for k in mapping if k not in OTHER]), len(RAMP) - 1)]
-    return HEX.sub(lambda m: mapping.get("#" + m.group(1).lower(), m.group(0)), svg)
+        h, c = "#" + m.group(1).lower(), split(m.group(1))
+        if h not in seen and max(c) - min(c) > 12:
+            seen[h] = GREYS[min(len(seen) - len(OTHER), len(GREYS) - 1)]
+    return HEX.sub(lambda m: seen.get("#" + m.group(1).lower(), m.group(0)), svg)
+
+
+def ramp(v):
+    k = max(0, min(1, v / 255)) * (len(PALETTE) - 1)
+    i = min(int(k), len(PALETTE) - 2)
+    a, b = split(PALETTE[i][1:]), split(PALETTE[i + 1][1:])
+    return "#%02x%02x%02x" % tuple(round(x + (y - x) * (k - i)) for x, y in zip(a, b))
+
+
+def paint(svg):
+    svg = RGB.sub(lambda m: ramp(int(m[1])) if m[1] == m[2] == m[3] else m[0], to_grey(svg))
+    return HEX.sub(lambda m: ramp(split(m[1])[0]) if len(set(split(m[1]))) == 1 else m[0], svg)
 
 
 if __name__ == "__main__":
@@ -34,5 +46,5 @@ if __name__ == "__main__":
         with open(path, encoding="utf-8") as fh:
             svg = fh.read()
         with open(path, "w", encoding="utf-8") as fh:
-            fh.write(recolour(svg))
-        print("recoloured", path)
+            fh.write(paint(svg))
+        print("painted", path)
