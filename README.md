@@ -1,29 +1,29 @@
-<a href="https://vaibhav-barman.github.io"><img src="./assets/9ee1e0adfb/hero.webp" width="100%" alt="Vaibhav Barman, AI engineer. Sunlight on a pool floor focuses into the name, breaks up under ripples and comes back."></a>
+<a href="https://vaibhav-barman.github.io"><img src="./assets/a876135882/hero.webp" width="100%" alt="Vaibhav Barman, AI engineer. Sand on a vibrating plate settles into the name, then into two Chladni figures, then back."></a>
 
 <p align="center">
-  <a href="https://vaibhav-barman.github.io"><img src="./assets/9ee1e0adfb/btn-portfolio.webp" height="40" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/vaibhavbarman/"><img src="./assets/9ee1e0adfb/btn-linkedin.webp" height="40" alt="LinkedIn"></a>
-  <a href="https://vaibhav-barman.github.io/Vaibhav_Barman_Resume.pdf"><img src="./assets/9ee1e0adfb/btn-resume.webp" height="40" alt="Resume"></a>
-  <a href="mailto:vaibhavbarman2609@gmail.com"><img src="./assets/9ee1e0adfb/btn-email.webp" height="40" alt="Email"></a>
+  <a href="https://vaibhav-barman.github.io"><img src="./assets/a876135882/btn-portfolio.webp" height="40" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/vaibhavbarman/"><img src="./assets/a876135882/btn-linkedin.webp" height="40" alt="LinkedIn"></a>
+  <a href="https://vaibhav-barman.github.io/Vaibhav_Barman_Resume.pdf"><img src="./assets/a876135882/btn-resume.webp" height="40" alt="Resume"></a>
+  <a href="mailto:vaibhavbarman2609@gmail.com"><img src="./assets/a876135882/btn-email.webp" height="40" alt="Email"></a>
 </p>
 
 I build **LLM agents, RAG pipelines and MCP servers** in Python, on local models and frontier APIs. One rule runs through all of it: a model shouldn’t grade its own homework. My agents draft, then something checkable decides whether the draft ships or goes back for another pass, with a hard limit on retries.
 
 I’m based in Jaipur, India, and open to **remote AI engineering roles**.
 
-<sub>Nobody typed that name. It is sunlight, bent by a computed lens until it lands in the right place. My agents get the same treatment: most first drafts are a blur, so something checks them before they go out.</sub>
+<sub>Every grain above jumps at random and stays only where the plate is still. That one rule turns noise into a figure, and it is how my agents work: a model proposes, something checkable decides.</sub>
 
 ## Projects
 
-<a href="https://github.com/vaibhav-barman/triagent"><img src="./assets/9ee1e0adfb/triagent.webp" width="100%" alt="Triagent: a raised hand drawn in light"></a>
+<a href="https://github.com/vaibhav-barman/triagent"><img src="./assets/a876135882/triagent.webp" width="100%" alt="Triagent: a sand figure of loops around a cross"></a>
 
-<a href="https://github.com/vaibhav-barman/twelfthman"><img src="./assets/9ee1e0adfb/twelfthman.webp" width="100%" alt="TwelfthMan: stumps and a cricket ball drawn in light"></a>
+<a href="https://github.com/vaibhav-barman/twelfthman"><img src="./assets/a876135882/twelfthman.webp" width="100%" alt="TwelfthMan: a sand figure of a crossed circle"></a>
 
-<a href="https://github.com/vaibhav-barman/blog-writing-agent"><img src="./assets/9ee1e0adfb/blog.webp" width="100%" alt="Blog Writing Agent: a pen nib drawn in light"></a>
+<a href="https://github.com/vaibhav-barman/blog-writing-agent"><img src="./assets/a876135882/blog.webp" width="100%" alt="Blog Writing Agent: a sand figure of nine rings"></a>
 
-<a href="https://github.com/vaibhav-barman/self-rag"><img src="./assets/9ee1e0adfb/selfrag.webp" width="100%" alt="Self-RAG: an eye drawn in light"></a>
+<a href="https://github.com/vaibhav-barman/self-rag"><img src="./assets/a876135882/selfrag.webp" width="100%" alt="Self-RAG: a sand figure of waves"></a>
 
-<a href="https://github.com/vaibhav-barman/corrective-rag"><img src="./assets/9ee1e0adfb/crag.webp" width="100%" alt="Corrective RAG: a magnifying glass drawn in light"></a>
+<a href="https://github.com/vaibhav-barman/corrective-rag"><img src="./assets/a876135882/crag.webp" width="100%" alt="Corrective RAG: a sand figure of petals"></a>
 
 | | Goes in | Comes out | In numbers |
 | :-- | :-- | :-- | :-- |
