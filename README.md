@@ -1,29 +1,29 @@
-<a href="https://vaibhav-barman.github.io"><img src="./assets/35d14991a6/hero.webp" width="100%" alt="Vaibhav Barman, AI engineer. A ray-traced black hole drifts across the name and bends the letters into a ring."></a>
+<a href="https://vaibhav-barman.github.io"><img src="./assets/6641018ff6/hero.webp" width="100%" alt="Vaibhav Barman, AI engineer. A rocket with his name on its side vents, ignites and climbs through a dusk sky."></a>
 
 <p align="center">
-  <a href="https://vaibhav-barman.github.io"><img src="./assets/35d14991a6/btn-portfolio.webp" height="40" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/vaibhavbarman/"><img src="./assets/35d14991a6/btn-linkedin.webp" height="40" alt="LinkedIn"></a>
-  <a href="https://vaibhav-barman.github.io/Vaibhav_Barman_Resume.pdf"><img src="./assets/35d14991a6/btn-resume.webp" height="40" alt="Resume"></a>
-  <a href="mailto:vaibhavbarman2609@gmail.com"><img src="./assets/35d14991a6/btn-email.webp" height="40" alt="Email"></a>
+  <a href="https://vaibhav-barman.github.io"><img src="./assets/6641018ff6/btn-portfolio.webp" height="40" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/vaibhavbarman/"><img src="./assets/6641018ff6/btn-linkedin.webp" height="40" alt="LinkedIn"></a>
+  <a href="https://vaibhav-barman.github.io/Vaibhav_Barman_Resume.pdf"><img src="./assets/6641018ff6/btn-resume.webp" height="40" alt="Resume"></a>
+  <a href="mailto:vaibhavbarman2609@gmail.com"><img src="./assets/6641018ff6/btn-email.webp" height="40" alt="Email"></a>
 </p>
 
 I build **LLM agents, RAG pipelines and MCP servers** in Python, on local models and frontier APIs. One rule runs through all of it: a model shouldn’t grade its own homework. My agents draft, then something checkable decides whether the draft ships or goes back for another pass, with a hard limit on retries.
 
 I’m based in Jaipur, India, and open to **remote AI engineering roles**.
 
-<sub>The picture above is computed, not drawn: one light ray per pixel, traced through a wormhole. When the hole crosses my name, the letters bend into an Einstein ring.</sub>
+<sub>My agents get a go or no-go poll before anything launches, and the last vote always belongs to a person.</sub>
 
 ## Projects
 
-<a href="https://github.com/vaibhav-barman/triagent"><img src="./assets/35d14991a6/triagent.webp" width="100%" alt="Triagent: a tilted black hole with a bright disk"></a>
+<a href="https://github.com/vaibhav-barman/triagent"><img src="./assets/6641018ff6/triagent.webp" width="100%" alt="Triagent: the rocket breaking through the clouds"></a>
 
-<a href="https://github.com/vaibhav-barman/twelfthman"><img src="./assets/35d14991a6/twelfthman.webp" width="100%" alt="TwelfthMan: a black hole filling the left edge"></a>
+<a href="https://github.com/vaibhav-barman/twelfthman"><img src="./assets/6641018ff6/twelfthman.webp" width="100%" alt="TwelfthMan: the boosters falling away at the edge of space"></a>
 
-<a href="https://github.com/vaibhav-barman/blog-writing-agent"><img src="./assets/35d14991a6/blog.webp" width="100%" alt="Blog Writing Agent: a black hole seen from above"></a>
+<a href="https://github.com/vaibhav-barman/blog-writing-agent"><img src="./assets/6641018ff6/blog.webp" width="100%" alt="Blog Writing Agent: the fairing opening"></a>
 
-<a href="https://github.com/vaibhav-barman/self-rag"><img src="./assets/35d14991a6/selfrag.webp" width="100%" alt="Self-RAG: a huge black hole, light showing through its centre"></a>
+<a href="https://github.com/vaibhav-barman/self-rag"><img src="./assets/6641018ff6/selfrag.webp" width="100%" alt="Self-RAG: the second stage burning"></a>
 
-<a href="https://github.com/vaibhav-barman/corrective-rag"><img src="./assets/35d14991a6/crag.webp" width="100%" alt="Corrective RAG: light pouring out of the far side"></a>
+<a href="https://github.com/vaibhav-barman/corrective-rag"><img src="./assets/6641018ff6/crag.webp" width="100%" alt="Corrective RAG: a satellite unfolding its panels"></a>
 
 | | Goes in | Comes out | In numbers |
 | :-- | :-- | :-- | :-- |
