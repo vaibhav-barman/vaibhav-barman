@@ -1,29 +1,29 @@
-<a href="https://vaibhav-barman.github.io"><img src="./assets/35d14991a6/hero.webp" width="100%" alt="Vaibhav Barman, AI engineer. A ray-traced black hole drifts across the name and bends the letters into a ring."></a>
+<a href="https://vaibhav-barman.github.io"><img src="./assets/4c02698756/hero.webp" width="100%" alt="Vaibhav Barman, AI engineer in Jaipur. A day passes over the city’s giant stone sundial, from dawn to star trails."></a>
 
 <p align="center">
-  <a href="https://vaibhav-barman.github.io"><img src="./assets/35d14991a6/btn-portfolio.webp" height="40" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/vaibhavbarman/"><img src="./assets/35d14991a6/btn-linkedin.webp" height="40" alt="LinkedIn"></a>
-  <a href="https://vaibhav-barman.github.io/Vaibhav_Barman_Resume.pdf"><img src="./assets/35d14991a6/btn-resume.webp" height="40" alt="Resume"></a>
-  <a href="mailto:vaibhavbarman2609@gmail.com"><img src="./assets/35d14991a6/btn-email.webp" height="40" alt="Email"></a>
+  <a href="https://vaibhav-barman.github.io"><img src="./assets/4c02698756/btn-portfolio.webp" height="40" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/vaibhavbarman/"><img src="./assets/4c02698756/btn-linkedin.webp" height="40" alt="LinkedIn"></a>
+  <a href="https://vaibhav-barman.github.io/Vaibhav_Barman_Resume.pdf"><img src="./assets/4c02698756/btn-resume.webp" height="40" alt="Resume"></a>
+  <a href="mailto:vaibhavbarman2609@gmail.com"><img src="./assets/4c02698756/btn-email.webp" height="40" alt="Email"></a>
 </p>
 
 I build **LLM agents, RAG pipelines and MCP servers** in Python, on local models and frontier APIs. One rule runs through all of it: a model shouldn’t grade its own homework. My agents draft, then something checkable decides whether the draft ships or goes back for another pass, with a hard limit on retries.
 
 I’m based in Jaipur, India, and open to **remote AI engineering roles**.
 
-<sub>The picture above is computed, not drawn: one light ray per pixel, traced through a wormhole. When the hole crosses my name, the letters bend into an Einstein ring.</sub>
+<sub>That is Jaipur’s Samrat Yantra: a sundial 27 metres tall, finished in 1734 and marked down to two seconds. You don’t have to trust it, you can look at the shadow. I build agents the same way, checked against ground truth.</sub>
 
 ## Projects
 
-<a href="https://github.com/vaibhav-barman/triagent"><img src="./assets/35d14991a6/triagent.webp" width="100%" alt="Triagent: a tilted black hole with a bright disk"></a>
+<a href="https://github.com/vaibhav-barman/triagent"><img src="./assets/4c02698756/triagent.webp" width="100%" alt="Triagent: a free-hanging brass circle"></a>
 
-<a href="https://github.com/vaibhav-barman/twelfthman"><img src="./assets/35d14991a6/twelfthman.webp" width="100%" alt="TwelfthMan: a black hole filling the left edge"></a>
+<a href="https://github.com/vaibhav-barman/twelfthman"><img src="./assets/4c02698756/twelfthman.webp" width="100%" alt="TwelfthMan: a ring of twelve stone pillars"></a>
 
-<a href="https://github.com/vaibhav-barman/blog-writing-agent"><img src="./assets/35d14991a6/blog.webp" width="100%" alt="Blog Writing Agent: a black hole seen from above"></a>
+<a href="https://github.com/vaibhav-barman/blog-writing-agent"><img src="./assets/4c02698756/blog.webp" width="100%" alt="Blog Writing Agent: twelve small sundials side by side"></a>
 
-<a href="https://github.com/vaibhav-barman/self-rag"><img src="./assets/35d14991a6/selfrag.webp" width="100%" alt="Self-RAG: a huge black hole, light showing through its centre"></a>
+<a href="https://github.com/vaibhav-barman/self-rag"><img src="./assets/4c02698756/selfrag.webp" width="100%" alt="Self-RAG: two bowls that map the sky"></a>
 
-<a href="https://github.com/vaibhav-barman/corrective-rag"><img src="./assets/35d14991a6/crag.webp" width="100%" alt="Corrective RAG: light pouring out of the far side"></a>
+<a href="https://github.com/vaibhav-barman/corrective-rag"><img src="./assets/4c02698756/crag.webp" width="100%" alt="Corrective RAG: a dial with two faces"></a>
 
 | | Goes in | Comes out | In numbers |
 | :-- | :-- | :-- | :-- |

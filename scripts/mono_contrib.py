@@ -9,7 +9,7 @@ its place on the ramp below.
 import re
 import sys
 
-PALETTE = ["#000000", "#ffffff"]
+PALETTE = ["#a9462f", "#b85a42", "#d98672", "#f2b98f", "#ffdca0", "#fff6e6"]
 GREYS = ["#f2f2f2", "#b8b8b8", "#8c8c8c", "#666666", "#4d4d4d", "#3a3a3a", "#2e2e2e"]
 OTHER = {"#444444": "#262626"}
 HEX = re.compile(r"#([0-9a-fA-F]{6})\b")
