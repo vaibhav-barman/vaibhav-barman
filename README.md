@@ -1,29 +1,29 @@
-<a href="https://vaibhav-barman.github.io"><img src="./assets/4c02698756/hero.webp" width="100%" alt="Vaibhav Barman, AI engineer in Jaipur. A day passes over the city’s giant stone sundial, from dawn to star trails."></a>
+<a href="https://vaibhav-barman.github.io"><img src="./assets/a876135882/hero.webp" width="100%" alt="Vaibhav Barman, AI engineer. Sand on a vibrating plate settles into the name, then into two Chladni figures, then back."></a>
 
 <p align="center">
-  <a href="https://vaibhav-barman.github.io"><img src="./assets/4c02698756/btn-portfolio.webp" height="40" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/vaibhavbarman/"><img src="./assets/4c02698756/btn-linkedin.webp" height="40" alt="LinkedIn"></a>
-  <a href="https://vaibhav-barman.github.io/Vaibhav_Barman_Resume.pdf"><img src="./assets/4c02698756/btn-resume.webp" height="40" alt="Resume"></a>
-  <a href="mailto:vaibhavbarman2609@gmail.com"><img src="./assets/4c02698756/btn-email.webp" height="40" alt="Email"></a>
+  <a href="https://vaibhav-barman.github.io"><img src="./assets/a876135882/btn-portfolio.webp" height="40" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/vaibhavbarman/"><img src="./assets/a876135882/btn-linkedin.webp" height="40" alt="LinkedIn"></a>
+  <a href="https://vaibhav-barman.github.io/Vaibhav_Barman_Resume.pdf"><img src="./assets/a876135882/btn-resume.webp" height="40" alt="Resume"></a>
+  <a href="mailto:vaibhavbarman2609@gmail.com"><img src="./assets/a876135882/btn-email.webp" height="40" alt="Email"></a>
 </p>
 
 I build **LLM agents, RAG pipelines and MCP servers** in Python, on local models and frontier APIs. One rule runs through all of it: a model shouldn’t grade its own homework. My agents draft, then something checkable decides whether the draft ships or goes back for another pass, with a hard limit on retries.
 
 I’m based in Jaipur, India, and open to **remote AI engineering roles**.
 
-<sub>That is Jaipur’s Samrat Yantra: a sundial 27 metres tall, finished in 1734 and marked down to two seconds. You don’t have to trust it, you can look at the shadow. I build agents the same way, checked against ground truth.</sub>
+<sub>Every grain above jumps at random and stays only where the plate is still. That one rule turns noise into a figure, and it is how my agents work: a model proposes, something checkable decides.</sub>
 
 ## Projects
 
-<a href="https://github.com/vaibhav-barman/triagent"><img src="./assets/4c02698756/triagent.webp" width="100%" alt="Triagent: a free-hanging brass circle"></a>
+<a href="https://github.com/vaibhav-barman/triagent"><img src="./assets/a876135882/triagent.webp" width="100%" alt="Triagent: a sand figure of loops around a cross"></a>
 
-<a href="https://github.com/vaibhav-barman/twelfthman"><img src="./assets/4c02698756/twelfthman.webp" width="100%" alt="TwelfthMan: a ring of twelve stone pillars"></a>
+<a href="https://github.com/vaibhav-barman/twelfthman"><img src="./assets/a876135882/twelfthman.webp" width="100%" alt="TwelfthMan: a sand figure of a crossed circle"></a>
 
-<a href="https://github.com/vaibhav-barman/blog-writing-agent"><img src="./assets/4c02698756/blog.webp" width="100%" alt="Blog Writing Agent: twelve small sundials side by side"></a>
+<a href="https://github.com/vaibhav-barman/blog-writing-agent"><img src="./assets/a876135882/blog.webp" width="100%" alt="Blog Writing Agent: a sand figure of nine rings"></a>
 
-<a href="https://github.com/vaibhav-barman/self-rag"><img src="./assets/4c02698756/selfrag.webp" width="100%" alt="Self-RAG: two bowls that map the sky"></a>
+<a href="https://github.com/vaibhav-barman/self-rag"><img src="./assets/a876135882/selfrag.webp" width="100%" alt="Self-RAG: a sand figure of waves"></a>
 
-<a href="https://github.com/vaibhav-barman/corrective-rag"><img src="./assets/4c02698756/crag.webp" width="100%" alt="Corrective RAG: a dial with two faces"></a>
+<a href="https://github.com/vaibhav-barman/corrective-rag"><img src="./assets/a876135882/crag.webp" width="100%" alt="Corrective RAG: a sand figure of petals"></a>
 
 | | Goes in | Comes out | In numbers |
 | :-- | :-- | :-- | :-- |
