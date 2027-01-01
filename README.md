@@ -1,29 +1,29 @@
-<a href="https://vaibhav-barman.github.io"><img src="./assets/6641018ff6/hero.webp" width="100%" alt="Vaibhav Barman, AI engineer. A rocket with his name on its side vents, ignites and climbs through a dusk sky."></a>
+<a href="https://vaibhav-barman.github.io"><img src="./assets/0449801c9e/hero.webp" width="100%" alt="Vaibhav Barman, AI engineer. A chrome rocket lifts off beside his name in steel letters, then a black hole stretches it and swallows it."></a>
 
 <p align="center">
-  <a href="https://vaibhav-barman.github.io"><img src="./assets/6641018ff6/btn-portfolio.webp" height="40" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/vaibhavbarman/"><img src="./assets/6641018ff6/btn-linkedin.webp" height="40" alt="LinkedIn"></a>
-  <a href="https://vaibhav-barman.github.io/Vaibhav_Barman_Resume.pdf"><img src="./assets/6641018ff6/btn-resume.webp" height="40" alt="Resume"></a>
-  <a href="mailto:vaibhavbarman2609@gmail.com"><img src="./assets/6641018ff6/btn-email.webp" height="40" alt="Email"></a>
+  <a href="https://vaibhav-barman.github.io"><img src="./assets/0449801c9e/btn-portfolio.webp" height="40" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/vaibhavbarman/"><img src="./assets/0449801c9e/btn-linkedin.webp" height="40" alt="LinkedIn"></a>
+  <a href="https://vaibhav-barman.github.io/Vaibhav_Barman_Resume.pdf"><img src="./assets/0449801c9e/btn-resume.webp" height="40" alt="Resume"></a>
+  <a href="mailto:vaibhavbarman2609@gmail.com"><img src="./assets/0449801c9e/btn-email.webp" height="40" alt="Email"></a>
 </p>
 
 I build **LLM agents, RAG pipelines and MCP servers** in Python, on local models and frontier APIs. One rule runs through all of it: a model shouldn’t grade its own homework. My agents draft, then something checkable decides whether the draft ships or goes back for another pass, with a hard limit on retries.
 
 I’m based in Jaipur, India, and open to **remote AI engineering roles**.
 
-<sub>My agents get a go or no-go poll before anything launches, and the last vote always belongs to a person.</sub>
+<sub>Some changes can’t be undone, so my agents stop before those and wait for a person.</sub>
 
 ## Projects
 
-<a href="https://github.com/vaibhav-barman/triagent"><img src="./assets/6641018ff6/triagent.webp" width="100%" alt="Triagent: the rocket breaking through the clouds"></a>
+<a href="https://github.com/vaibhav-barman/triagent"><img src="./assets/0449801c9e/triagent.webp" width="100%" alt="Triagent: a crew capsule in orbit"></a>
 
-<a href="https://github.com/vaibhav-barman/twelfthman"><img src="./assets/6641018ff6/twelfthman.webp" width="100%" alt="TwelfthMan: the boosters falling away at the edge of space"></a>
+<a href="https://github.com/vaibhav-barman/twelfthman"><img src="./assets/0449801c9e/twelfthman.webp" width="100%" alt="TwelfthMan: a chrome ball with a stitched seam, in orbit over India"></a>
 
-<a href="https://github.com/vaibhav-barman/blog-writing-agent"><img src="./assets/6641018ff6/blog.webp" width="100%" alt="Blog Writing Agent: the fairing opening"></a>
+<a href="https://github.com/vaibhav-barman/blog-writing-agent"><img src="./assets/0449801c9e/blog.webp" width="100%" alt="Blog Writing Agent: a space telescope with hexagonal mirrors"></a>
 
-<a href="https://github.com/vaibhav-barman/self-rag"><img src="./assets/6641018ff6/selfrag.webp" width="100%" alt="Self-RAG: the second stage burning"></a>
+<a href="https://github.com/vaibhav-barman/self-rag"><img src="./assets/0449801c9e/selfrag.webp" width="100%" alt="Self-RAG: a ring-shaped space station"></a>
 
-<a href="https://github.com/vaibhav-barman/corrective-rag"><img src="./assets/6641018ff6/crag.webp" width="100%" alt="Corrective RAG: a satellite unfolding its panels"></a>
+<a href="https://github.com/vaibhav-barman/corrective-rag"><img src="./assets/0449801c9e/crag.webp" width="100%" alt="Corrective RAG: a satellite carrying four canisters"></a>
 
 | | Goes in | Comes out | In numbers |
 | :-- | :-- | :-- | :-- |
