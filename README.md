@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://vaibhav-barman.github.io/vaibhav-barman/">
+<a href="https://vaibhav-barman.github.io/">
   <img src="./assets/v2/hero.svg" width="100%" alt="Vaibhav Barman. AI engineer building agentic systems. A liquid-chrome sphere with agents orbiting it."/>
 </a>
 
@@ -187,7 +187,7 @@ It's the same loop each time: the **human sign-off gate** in Triagent and Twelft
 **Hiring for an AI engineering role, or building something agentic? I'd like to hear about it.**
 
 <p>
-  <a href="https://vaibhav-barman.github.io/vaibhav-barman/"><img src="https://img.shields.io/badge/3D-PROFILE-ffffff?style=for-the-badge&labelColor=000000&color=111111&logo=threedotjs&logoColor=white" alt="3D"/></a>
+  <a href="https://vaibhav-barman.github.io/"><img src="https://img.shields.io/badge/3D-PROFILE-ffffff?style=for-the-badge&labelColor=000000&color=111111&logo=threedotjs&logoColor=white" alt="3D"/></a>
   <a href="https://vaibhav-barman.github.io/resume.html"><img src="https://img.shields.io/badge/RESUME-PDF-ffffff?style=for-the-badge&labelColor=000000&color=111111&logo=readdotcv&logoColor=white" alt="RESUME"/></a>
   <a href="mailto:vaibhavbarman2609@gmail.com"><img src="https://img.shields.io/badge/EMAIL-say_hello-ffffff?style=for-the-badge&labelColor=000000&color=111111&logo=gmail&logoColor=white" alt="EMAIL"/></a>
   <img src="https://komarev.com/ghpvc/?username=vaibhav-barman&style=for-the-badge&color=111111&label=VISITORS" alt="Profile views"/>
